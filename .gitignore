@@ -1,0 +1,7 @@
+node_modules
+dist
+# Nunca subir datos personales a este repositorio
+*.gsheet
+*.pdf
+*.xlsx
+*.csv

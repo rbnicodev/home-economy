@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="connect-src 'self' ws://localhost:* https://*.googleapis.com https://*.google.com; object-src 'none'; base-uri 'self'" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="theme-color" content="#f2f4f1" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101613" media="(prefers-color-scheme: dark)" />
+    <meta name="description" content="Presupuesto familiar sobre tu propia hoja de cálculo" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icono.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icono-192.png" />
+    <title>Casa al día</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/ui/main.tsx"></script>
+  </body>
+</html>
